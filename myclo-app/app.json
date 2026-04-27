@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "myclo-app",
+    "slug": "myclo-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "MyClo 需要使用相机拍摄衣物以导入数字衣柜",
+        "NSPhotoLibraryUsageDescription": "MyClo 需要访问相册以导入衣物图片",
+        "NSPhotoLibraryAddUsageDescription": "MyClo 需要保存处理后的衣物图片"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-camera",
+      "expo-font"
+    ]
+  }
+}
